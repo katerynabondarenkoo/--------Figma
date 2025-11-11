@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthSpecialist</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="blue-rectangle">
+        <div class="container header-content-wrapper">
+            <a href="index.html" class="logo-container">
+                <div class="logo-icon">
+                    <div class="logo-dot"></div>
+                    <div class="logo-dot"></div>
+                    <div class="logo-dot"></div>
+                    <div class="logo-dot"></div>
+                </div>
+                <span class="logo-text">
+                    <span class="logo-bold">Health</span><span class="logo-light">Specialist</span>
+                </span>
+            </a>
+
+            <nav class="navigation">
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="#">SERVICES</a></li>
+                    <li class="dropdown-parent">
+                        <a href="#" id="doctors-toggle">DOCTORS</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">Philis K Vance MD</a></li>
+                            <li><a href="#">Stanley K Hudson MD</a></li>
+                            <li><a href="#">Kevin D Malone MD</a></li>
+                            <li><a href="#">Angela S Martin MD</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">CONTACT</a></li>
+                </ul>
+            </nav>
+
+            <div class="user-actions">
+                <a href="#" class="btn btn-login">LOG IN</a>
+                <a href="#" class="btn btn-signup">SIGN UP</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        
+        <div class="container hero-section">
+            <div class="hero-text">
+                <h1>Dedicated Health <br>Care Specialists</h1>
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur tincidunt massa erat, in iaculis ante mattis et. Etiam eu sem varius, convallis sapien a, vehicula libero. Curabitur nec sagittis nisi, gravida volutpat mauris. Duis posuere diam sed nisl tincidunt lacinia.
+                </p>
+                <p>
+                    Vivamus dignissim sapien quis dolor gravida efficitur. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Pellentesque vestibulum eu nisl vitae luctus.
+                </p>
+                <a href="#" class="btn-learn-more">LEARN MORE</a>
+            </div>
+            
+            <div class="hero-image">
+                <img src="images/ambulance-illustration.png" alt="Ambulance and medical supplies illustration">
+            </div>
+    
+        </div>
+
+        <section class="info-cards">
+            <div class="container cards-container">
+                <div class="info-card">
+                    <h2>EMERGENCIES</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing. elit. Sed elementum dui a eros egestas, in blandit diam. condimentum. Praesent ut dignissim leo Vestibulum viverra aliquet turpis, non vehicula purus.</p>
+                    <a href="#" class="btn-card">MORE INFO</a>
+                </div>
+
+                <div class="info-card">
+                    <h2>OPERATING HOURS</h2>
+                    <div class="hours-schedule">
+                        <div class="hours-row">
+                            <span class="day">MONDAY - FRIDAY</span>
+                            <span class="time">08:00 - 18:00</span>
+                        </div>
+                        <div class="hours-row">
+                            <span class="day">SATURDAY</span>
+                            <span class="time">10:00 - 16:00</span>
+                        </div>
+                        <div class="hours-row">
+                            <span class="day">SUNDAY</span>
+                            <span class="time">10:00 - 14:00</span>
+                        </div>
+                    </div>
+                    <a href="#" class="btn-card">MAKE AN APPOINTMENT</a>
+                </div>
+
+                <div class="info-card">
+                    <h2>TEST RESULTS</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing. elit. Sed elementum dui a eros egestas, in blandit diam. condimentum. Praesent ut dignissim leo Vestibulum viverra aliquet turpis, non vehicula purus.</p>
+                    <a href="#" class="btn-card">CHECK TEST</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="doctors-section slider-container">
+            <div class="container">
+                <h2 class="section-title">Doctors</h2>
+                <div class="slider-wrapper">
+                    <div class="doctors-container slider-track">
+                        <div class="doctor-card">
+                            <img src="images/doctor-vance.jpg" alt="Doctor Phillis K Vance">
+                            <div class="doctor-info">
+                                <h3 class="doctor-name">Philis K Vance MD</h3>
+                                <span class="doctor-specialty">Family Medicine</span>
+                            </div>
+                        </div>
+
+                        <div class="doctor-card">
+                            <img src="images/doctor-hudson.jpg" alt="Doctor Stanley K Hudson">
+                            <div class="doctor-info">
+                                <h3 class="doctor-name">Stanley K Hudson MD</h3>
+                                <span class="doctor-specialty">Internal Medicine</span>
+                            </div>
+                        </div>
+
+                        <div class="doctor-card">
+                            <img src="images/doctor-malone.jpg" alt="Doctor Kevin D Malone">
+                            <div class="doctor-info">
+                                <h3 class="doctor-name">Kevin D Malone MD</h3>
+                                <span class="doctor-specialty">Cardiology</span>
+                            </div>
+                        </div>
+
+                        <div class="doctor-card">
+                            <img src="images/doctor-angela.jpg" alt="Doctor Angela S Martin">
+                            <div class="doctor-info">
+                                <h3 class="doctor-name">Angela S Martin MD</h3>
+                                <span class="doctor-specialty">Physical Therapy</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="slider-arrow prev-arrow" aria-label="Previous slide">&#10094;</button>
+                <button class="slider-arrow next-arrow" aria-label="Next slide">&#10095;</button>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-container">
+
+            <div class="footer-column footer-logo-column">
+                <a href="index.html" class="logo-container-footer">
+                    <div class="logo-icon-footer">
+                        <div class="logo-dot-footer"></div>
+                        <div class="logo-dot-footer"></div>
+                        <div class="logo-dot-footer"></div>
+                        <div class="logo-dot-footer"></div>
+                    </div>
+                    <span class="logo-text-footer">
+                        <span class="logo-bold">Health</span><span class="logo-light">Specialist</span>
+                    </span>
+                </a>
+            </div>
+
+            <div class="footer-column">
+                <h4>SERVICES</h4>
+                <ul>
+                    <li><a href="#">Family Medicine</a></li>
+                    <li><a href="#">Internal Medicine</a></li>
+                    <li><a href="#">Cardiology</a></li>
+                    <li><a href="#">Physical Therapy</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>DOCTORS</h4>
+                <ul>
+                    <li><a href="#">Philis K Vance MD</a></li>
+                    <li><a href="#">Stanley K Hudson MD</a></li>
+                    <li><a href="#">Kevin D Malone MD</a></li>
+                    <li><a href="#">Angela S Martin MD</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>CONTACT</h4>
+                <a href="tel:4041234567" class="btn-contact">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                        <path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.6 17.6 0 0 0 4.168 6.608 17.6 17.6 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.68.68 0 0 0-.58-.122l-2.19.547a1.75 1.75 0 0 1-1.657-.459L5.482 8.062a1.75 1.75 0 0 1-.46-1.657l.548-2.19a.68.68 0 0 0-.122-.58zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547c.52-.13 1.071-.015 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03.002-2.137.702-2.877z"/>
+                    </svg>
+                    (404) 123 - 4567
+                </a>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
